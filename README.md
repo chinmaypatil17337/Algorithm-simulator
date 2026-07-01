@@ -1,73 +1,234 @@
-# Welcome to your Lovable project
+# Algorithm Simulator
 
-## Project info
+An interactive web-based platform for visualizing and learning fundamental Computer Science algorithms through step-by-step simulations. The project provides an intuitive interface that helps students understand the working of various algorithms instead of simply memorizing them.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## Features
 
-There are several ways of editing your application.
+### Operating System Algorithms
+- CPU Scheduling
+- Page Replacement
+- Disk Scheduling
+- Memory Management
+- Process Synchronization
+- Deadlock Handling
 
-**Use Lovable**
+### Data Structures & Algorithms
+- Sorting Algorithms
+- Binary Search
+- Greedy Algorithms
+- Graph Algorithms
+- Dynamic Programming
+- Backtracking
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+### SPCC (System Programming & Compiler Construction)
+- Assembler
+- Macro Processor
+- Parsing Techniques
+- Code Generation
 
-Changes made via Lovable will be committed automatically to this repo.
+### Cryptography
+- Classical Cryptography
+- Symmetric Encryption
+- Asymmetric Encryption
+- Hash Functions
+- Network Security
 
-**Use your preferred IDE**
+### Artificial Intelligence
+- Search Algorithms
+- Minimax Algorithm
+- Machine Learning Basics
+- Neural Networks
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+### Additional Modules
+- Virtual Lab
+- Algorithm Library
+- Experiment History
+- Leaderboard
+- Analytics Dashboard
+- User Authentication
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+---
 
-Follow these steps:
+## Tech Stack
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+### Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- shadcn/ui
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+### Backend & Database
+- Supabase
+- PostgreSQL
 
-# Step 3: Install the necessary dependencies.
-npm i
+### State Management
+- TanStack React Query
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+### Routing
+- React Router DOM
+
+---
+
+## Project Structure
+
+```
+Algorithm-Simulator/
+│
+├── public/
+├── src/
+│   ├── components/
+│   ├── hooks/
+│   ├── pages/
+│   ├── integrations/
+│   ├── lib/
+│   └── utils/
+│
+├── package.json
+├── vite.config.ts
+└── README.md
+```
+
+---
+
+## Installation
+
+### 1. Clone the Repository
+
+```bash
+git clone <repository-url>
+cd Algorithm-Simulator
+```
+
+### 2. Install Dependencies
+
+```bash
+npm install
+```
+
+### 3. Configure Environment Variables
+
+Create a `.env` file in the root directory.
+
+```env
+VITE_SUPABASE_URL=your_supabase_url
+VITE_SUPABASE_ANON_KEY=your_supabase_anon_key
+```
+
+---
+
+## Running the Project
+
+Start the development server.
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+The application will be available at
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+```
+http://localhost:5173
+```
 
-**Use GitHub Codespaces**
+---
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+## Build for Production
 
-## What technologies are used for this project?
+```bash
+npm run build
+```
 
-This project is built with:
+Preview the production build
 
-- Vite
-- TypeScript
+```bash
+npm run preview
+```
+
+---
+
+## Available Scripts
+
+| Command | Description |
+|----------|-------------|
+| `npm run dev` | Starts development server |
+| `npm run build` | Creates production build |
+| `npm run preview` | Preview production build |
+| `npm run lint` | Run ESLint |
+| `npm run test` | Execute test suite |
+
+---
+
+## Educational Purpose
+
+This simulator is designed to help students:
+
+- Understand algorithm execution visually.
+- Learn through interactive simulations.
+- Compare different algorithms.
+- Practice operating system concepts.
+- Explore compiler design.
+- Study cryptography fundamentals.
+- Improve algorithmic problem-solving.
+
+---
+
+## Screenshots
+
+Add screenshots of the following pages:
+
+- Dashboard
+- CPU Scheduling
+- Page Replacement
+- Disk Scheduling
+- Sorting Visualizer
+- Graph Algorithms
+- Cryptography Module
+- AI Module
+
+---
+
+## Future Enhancements
+
+- More algorithm visualizations
+- Performance comparison graphs
+- Quiz module
+- Export simulation reports
+- Dark/Light theme customization
+- Mobile responsive improvements
+- Additional AI algorithms
+
+---
+
+## Requirements
+
+- Node.js 18+
+- npm 9+
+- Modern Web Browser
+
+---
+
+## License
+
+This project is developed for educational purposes.
+
+---
+
+## Author
+
+**Chinmay Patil**
+
+Bachelor of Engineering (Computer Engineering)
+
+---
+
+## Acknowledgements
+
 - React
-- shadcn-ui
+- Vite
 - Tailwind CSS
-
-## How can I deploy this project?
-
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
-
-## Can I connect a custom domain to my Lovable project?
-
-Yes, you can!
-
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
-
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+- Supabase
+- shadcn/ui
+- TanStack Query
